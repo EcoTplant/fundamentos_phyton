@@ -56,3 +56,7 @@ Al ejecutar `seccion3/comprobacion.py` se obtienen los siguientes resultados:
 - La división (`/`) siempre devuelve un número **float**.
 - El operador `**` tiene mayor prioridad que `*` y `/`.
 - Los paréntesis permiten forzar el orden de evaluación.
+
+### Variables y operadores (`seccion4/`)
+
+- **variables.py**: se declaran tres variables (`john`, `mary`, `adam`) y se calcula el total de manzanas. Se muestran sumas, restas, multiplicaciones y divisiones enteras.
