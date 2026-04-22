@@ -1,4 +1,25 @@
 # Fundamentos de Python
+
+# Ejercicios de Operadores Matemáticos en Python
+
+Este repositorio contiene la solución a una serie de ejercicios prácticos sobre **operadores matemáticos** en Python, incluyendo ejemplos de precedencia, uso de paréntesis, operadores aritméticos, de asignación y conversiones. El objetivo es comprender cómo Python evalúa las expresiones y aplicar correctamente las reglas de prioridad.
+
+## Estructura del repositorio
+├── seccion1/
+│ ├── hola_mundo.py # Primeros prints y sintaxis básica
+│ ├── print_argumentos.py # Uso de sep y end en print()
+│ └── formato_salida.py # Dibujos con print y repetición de cadenas
+├── seccion2/
+│ └── lab_cadena.py # Manejo de comillas y caracteres de escape
+├── seccion3/
+│ ├── comprobacion.py # Código que evalúa 15 expresiones matemáticas
+│ └── operadores.md # Explicación paso a paso de cada expresión
+└── seccion4/
+├── variables.py # Declaración de variables y operaciones básicas
+├── operadores.py # Evaluación de un polinomio
+└── convertidor.py # Conversión entre millas y kilómetros
+
+
 ### Salida formateada (`seccion1/`)
 
 - **hola_mundo.py**: primeros prints, uso de `;` para múltiples instrucciones y comillas simples.
@@ -62,3 +83,17 @@ Al ejecutar `seccion3/comprobacion.py` se obtienen los siguientes resultados:
 - **variables.py**: se declaran tres variables (`john`, `mary`, `adam`) y se calcula el total de manzanas. Se muestran sumas, restas, multiplicaciones y divisiones enteras.
 - **operadores.py**: se evalúa el polinomio `y = 3x³ - 2x² + 3x - 1` para `x = 1.0`, obteniendo `y = 3.0`.
 - **convertidor.py**: convierte millas a kilómetros y viceversa usando el factor `1.61`. Se redondea a dos decimales.
+
+Cómo ejecutar los ejemplos
+
+    Clona el repositorio.
+
+    Asegúrate de tener Python 3 instalado.
+
+    Navega a cada carpeta y ejecuta los scripts:
+
+    EJEMPLO:
+    python seccion3/comprobacion.py
+    python seccion4/variables.py
+    python seccion4/operadores.py
+    python seccion4/convertidor.py
