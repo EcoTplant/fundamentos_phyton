@@ -8,3 +8,51 @@
 ### Cadenas (`seccion2/`)
 
 - **lab_cadena.py**: muestra cómo combinar comillas dobles y triples para generar la salida: `"Estoy"""aprendiendo""""""Python"""`
+
+## 🧮 Operadores Matemáticos: Lógica y Precedencia
+
+Python sigue las reglas matemáticas estándar de **prioridad de operadores** (de mayor a menor):
+
+1. **Paréntesis** `( )`
+2. **Exponentes** `**`
+3. **Multiplicación, división, módulo** `*`, `/`, `//`, `%`
+4. **Suma y resta** `+`, `-`
+
+Cuando los operadores tienen la misma prioridad, se evalúan de **izquierda a derecha** (excepto la exponenciación, que es de derecha a izquierda).
+
+### Ejemplo de análisis
+
+Expresión: `5 + 3 * 2`
+
+- Primero se evalúa `3 * 2 = 6`
+- Luego `5 + 6 = 11`
+
+> En el archivo `seccion3/operadores.md` se encuentra el desglose completo de las 15 expresiones.
+
+## 📊 Ejecución y salidas esperadas
+
+Al ejecutar `seccion3/comprobacion.py` se obtienen los siguientes resultados:
+
+| Ejercicio | Expresión                | Salida |
+|-----------|--------------------------|--------|
+| 1         | `5 + 3 * 2`              | 11     |
+| 2         | `8 / 2 + 4 * 3`          | 16.0   |
+| 3         | `(7 + 3) * 2 - 5`        | 15     |
+| 4         | `10 - 4 + 2 * 3`         | 12     |
+| 5         | `(10 / 2) * (3 + 2) - 4` | 21.0   |
+| 6         | `2 + 3 * (4 - 1)`        | 11     |
+| 7         | `5 * 2 ** 3`             | 40     |
+| 8         | `6 + 4 / 2 ** 2`         | 7.0    |
+| 9         | `10 % 3 + 2 * 5`         | 11     |
+| 10        | `(8 + 2) * 3 ** 2`       | 90     |
+| 11        | `7 + 2 * (3 + 5) / 4`    | 11.0   |
+| 12        | `2 ** 3 * 4 / 2`         | 16.0   |
+| 13        | `9 - 6 + 3 ** 2`         | 12     |
+| 14        | `(7 - 2) * 5 + 3 ** 2`   | 34     |
+| 15        | `4 * 2 ** 3 / 8 + 1`     | 5.0    |
+
+### 🔍 Observaciones
+
+- La división (`/`) siempre devuelve un número **float**.
+- El operador `**` tiene mayor prioridad que `*` y `/`.
+- Los paréntesis permiten forzar el orden de evaluación.
