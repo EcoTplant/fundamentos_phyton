@@ -60,3 +60,4 @@ Al ejecutar `seccion3/comprobacion.py` se obtienen los siguientes resultados:
 ### Variables y operadores (`seccion4/`)
 
 - **variables.py**: se declaran tres variables (`john`, `mary`, `adam`) y se calcula el total de manzanas. Se muestran sumas, restas, multiplicaciones y divisiones enteras.
+- **operadores.py**: se evalúa el polinomio `y = 3x³ - 2x² + 3x - 1` para `x = 1.0`, obteniendo `y = 3.0`.
